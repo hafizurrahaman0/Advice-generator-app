@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root {
+    --color-blue-200: hsl(193, 38%, 86%);
+    --color-green-300: hsl(150, 100%, 66%);
+    --color-blue-600: hsl(217, 19%, 38%);
+    --color-blue-900: hsl(217, 19%, 24%);
+    --color-blue-950: hsl(218, 23%, 16%);
+    --font-family: 'Manrope', sans-serif;
+    --font-weight-bold: 800;
+    --font-size-quote: 28px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: var(--color-blue-950);
+    color: hsl(193, 38%, 86%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    position: relative;
+    background-color: var(--color-blue-900);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 2rem 2rem 6rem;
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    min-height: 300px;
+}
+
+.advice-id {
+    font-size: 0.8rem;
+    color: hsl(150, 100%, 66%);
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+.advice-text {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.divider-container {
+    /* background-color: red; */
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+
+.buttons {
+    position: relative;
+    top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.divider {
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.generate-button {
+    background-color: hsl(150, 100%, 66%);
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.generate-button:hover {
+    background-color: hsl(150, 100%, 56%);
+    box-shadow: 0 0 15px rgba(2, 255, 192, 0.2);
+
+}
+
+.generate-button img {
+    width: 20px;
+    height: 20px;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 1rem;
+    }
+
+    .divider {
+        width: 80%;
+        bottom: 40px;
+    }
+}

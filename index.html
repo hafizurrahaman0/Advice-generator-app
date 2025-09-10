@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Advice generator app</title>
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+      margin-top: 5rem;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="https://kit.fontawesome.com/d23c1b95e3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <main>
+    <div class="container">
+      <p class="advice-id">Advice #<span id="adviceID">177</span></p>
+      <p class="advice-text" id="advice">"It is easy to sit up and take notice, what's difficult is getting up and
+        taking action."</p>
+      <div class="divider-container">
+        <img class="divider" src="./images/pattern-divider-mobile.svg" alt="divider">
+        <div class="buttons">
+          <button class="generate-button">
+            <img src="./images/icon-dice.svg" alt="dice">
+          </button>
+          <button class="generate-button" id="copyAdvice"><i class="fa-solid fa-clipboard fa-2x"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="https://www.frontendmentor.io/profile/hafizurrahaman0">Hafizur Rahaman</a>.
+    </div>
+  </main>
+
+  <script src="./js/script.js"></script>
+
+</body>
+</html>
